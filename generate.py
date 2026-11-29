@@ -7,7 +7,8 @@ proxy. This script downloads the upstream map, then overwrites the handful of
 OpenRouter routes we actually use with live prices from openrouter.ai, and
 writes the merged result to model_prices_and_context_window.json.
 
-Run locally or via .github/workflows/sync.yml (weekly, cloud-side).
+Run locally, or weekly via litellm-cost-map-sync.timer on the gateway box
+(Mon 04:00, ../litellm-cost-map-update.sh), which commits + pushes on change.
 """
 import json
 import os
